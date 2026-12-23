@@ -11,6 +11,7 @@ A worker records a support request against a program. The form checks the househ
 | | Item |
 |---|---|
 | Built and tested | Solution and publisher (`csi`). Case table extended with seven columns. Two custom tables, Program and Checklist Item. Sample programs loaded from CSV. Support Request main form with a related-records grid. JavaScript form script registered on form load. Model-driven app. |
+| Exported | Unmanaged (1.0.0.1) and managed (1.0.0.2) solution packages in `solution/`. |
 | Tested | 18 unit tests for the form script. Manual tests T1, T2, T3, T4 and T9 run in the app and passed (see [docs/test-cases.md](docs/test-cases.md)). |
 | Designed, not built yet | The three cloud flows. The household-size business rule. The custom view. Security roles. |
 | Written, not run yet | Accessibility checklist. Solution checker. Release workflow. |

@@ -1,0 +1,676 @@
+<ImportExportXml version="9.2.26121.138" SolutionPackageVersion="9.2" languagecode="1033" generatedBy="CrmLive" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" OrganizationVersion="9.2.26121.138" OrganizationSchemaType="Full" CRMServerServiceabilityVersion="9.2.26121.00138">
+  <SolutionManifest>
+    <UniqueName>CommunitySupportIntake</UniqueName>
+    <LocalizedNames>
+      <LocalizedName description="Community Support Intake" languagecode="1033" />
+    </LocalizedNames>
+    <Descriptions />
+    <Version>1.0.0.1</Version>
+    <Managed>0</Managed>
+    <Publisher>
+      <UniqueName>csi</UniqueName>
+      <LocalizedNames>
+        <LocalizedName description="Community Support Intake" languagecode="1033" />
+      </LocalizedNames>
+      <Descriptions />
+      <EMailAddress xsi:nil="true"></EMailAddress>
+      <SupportingWebsiteUrl xsi:nil="true"></SupportingWebsiteUrl>
+      <CustomizationPrefix>csi</CustomizationPrefix>
+      <CustomizationOptionValuePrefix>77033</CustomizationOptionValuePrefix>
+      <Addresses>
+        <Address>
+          <AddressNumber>1</AddressNumber>
+          <AddressTypeCode>1</AddressTypeCode>
+          <City xsi:nil="true"></City>
+          <County xsi:nil="true"></County>
+          <Country xsi:nil="true"></Country>
+          <Fax xsi:nil="true"></Fax>
+          <FreightTermsCode xsi:nil="true"></FreightTermsCode>
+          <ImportSequenceNumber xsi:nil="true"></ImportSequenceNumber>
+          <Latitude xsi:nil="true"></Latitude>
+          <Line1 xsi:nil="true"></Line1>
+          <Line2 xsi:nil="true"></Line2>
+          <Line3 xsi:nil="true"></Line3>
+          <Longitude xsi:nil="true"></Longitude>
+          <Name xsi:nil="true"></Name>
+          <PostalCode xsi:nil="true"></PostalCode>
+          <PostOfficeBox xsi:nil="true"></PostOfficeBox>
+          <PrimaryContactName xsi:nil="true"></PrimaryContactName>
+          <ShippingMethodCode>1</ShippingMethodCode>
+          <StateOrProvince xsi:nil="true"></StateOrProvince>
+          <Telephone1 xsi:nil="true"></Telephone1>
+          <Telephone2 xsi:nil="true"></Telephone2>
+          <Telephone3 xsi:nil="true"></Telephone3>
+          <TimeZoneRuleVersionNumber xsi:nil="true"></TimeZoneRuleVersionNumber>
+          <UPSZone xsi:nil="true"></UPSZone>
+          <UTCOffset xsi:nil="true"></UTCOffset>
+          <UTCConversionTimeZoneCode xsi:nil="true"></UTCConversionTimeZoneCode>
+        </Address>
+        <Address>
+          <AddressNumber>2</AddressNumber>
+          <AddressTypeCode>1</AddressTypeCode>
+          <City xsi:nil="true"></City>
+          <County xsi:nil="true"></County>
+          <Country xsi:nil="true"></Country>
+          <Fax xsi:nil="true"></Fax>
+          <FreightTermsCode xsi:nil="true"></FreightTermsCode>
+          <ImportSequenceNumber xsi:nil="true"></ImportSequenceNumber>
+          <Latitude xsi:nil="true"></Latitude>
+          <Line1 xsi:nil="true"></Line1>
+          <Line2 xsi:nil="true"></Line2>
+          <Line3 xsi:nil="true"></Line3>
+          <Longitude xsi:nil="true"></Longitude>
+          <Name xsi:nil="true"></Name>
+          <PostalCode xsi:nil="true"></PostalCode>
+          <PostOfficeBox xsi:nil="true"></PostOfficeBox>
+          <PrimaryContactName xsi:nil="true"></PrimaryContactName>
+          <ShippingMethodCode>1</ShippingMethodCode>
+          <StateOrProvince xsi:nil="true"></StateOrProvince>
+          <Telephone1 xsi:nil="true"></Telephone1>
+          <Telephone2 xsi:nil="true"></Telephone2>
+          <Telephone3 xsi:nil="true"></Telephone3>
+          <TimeZoneRuleVersionNumber xsi:nil="true"></TimeZoneRuleVersionNumber>
+          <UPSZone xsi:nil="true"></UPSZone>
+          <UTCOffset xsi:nil="true"></UTCOffset>
+          <UTCConversionTimeZoneCode xsi:nil="true"></UTCConversionTimeZoneCode>
+        </Address>
+      </Addresses>
+    </Publisher>
+    <RootComponents>
+      <RootComponent type="1" schemaName="csi_checklistitem" behavior="0" />
+      <RootComponent type="1" schemaName="csi_program" behavior="0" />
+      <RootComponent type="1" schemaName="incident" behavior="2" />
+      <RootComponent type="61" schemaName="csi_/js/supportrequest.js" behavior="0" />
+      <RootComponent type="62" schemaName="csi_CommunitySupportIntake" behavior="0" />
+      <RootComponent type="80" schemaName="csi_CommunitySupportIntake" behavior="0" />
+    </RootComponents>
+    <MissingDependencies>
+      <MissingDependency>
+        <Required type="1" schemaName="contract" displayName="Contract" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Support Request" parentDisplayName="Case" id="{dfde386b-1aff-f111-a2cf-0022486e0cd1}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="contract" displayName="Contract" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Information" parentDisplayName="Case" id="{f658c846-f74c-459b-b591-b97558958106}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="incident" displayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="1" schemaName="incident" displayName="Case" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="incident" displayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="2" schemaName="csi_consentgiven" displayName="Consent Given" parentSchemaName="incident" parentDisplayName="Case" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="incident" displayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="2" schemaName="csi_documentscomplete" displayName="Documents Complete" parentSchemaName="incident" parentDisplayName="Case" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="incident" displayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="2" schemaName="csi_eligibilityresult" displayName="Eligibility Result" parentSchemaName="incident" parentDisplayName="Case" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="incident" displayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="2" schemaName="csi_householdsize" displayName="Household Size" parentSchemaName="incident" parentDisplayName="Case" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="incident" displayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="2" schemaName="csi_incomelimit" displayName="Income Limit" parentSchemaName="incident" parentDisplayName="Case" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="incident" displayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="2" schemaName="csi_incomelimit_base" displayName="Income Limit (Base)" parentSchemaName="incident" parentDisplayName="Case" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="incident" displayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="2" schemaName="csi_monthlyincome" displayName="Monthly Income" parentSchemaName="incident" parentDisplayName="Case" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="incident" displayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="2" schemaName="csi_monthlyincome_base" displayName="Monthly Income (Base)" parentSchemaName="incident" parentDisplayName="Case" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="incident" displayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="2" schemaName="csi_program" displayName="Program" parentSchemaName="incident" parentDisplayName="Case" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="incident" displayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Support Request" parentDisplayName="Case" id="{dfde386b-1aff-f111-a2cf-0022486e0cd1}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="incident" displayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="62" schemaName="csi_CommunitySupportIntake" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="incident" displayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="80" schemaName="csi_CommunitySupportIntake" displayName="Community Support Intake" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="knowledgearticleincident" displayName="Knowledge Article Incident" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Support Request" parentDisplayName="Case" id="{dfde386b-1aff-f111-a2cf-0022486e0cd1}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="blockedprofile" displayName="Blocked Profile" parentSchemaName="incident" parentDisplayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Support Request" parentDisplayName="Case" id="{dfde386b-1aff-f111-a2cf-0022486e0cd1}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="caseorigincode" displayName="Origin" parentSchemaName="incident" parentDisplayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Support Request" parentDisplayName="Case" id="{dfde386b-1aff-f111-a2cf-0022486e0cd1}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="caseorigincode" displayName="Origin" parentSchemaName="incident" parentDisplayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Information" parentDisplayName="Case" id="{f658c846-f74c-459b-b591-b97558958106}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="casetypecode" displayName="Case Type" parentSchemaName="incident" parentDisplayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Support Request" parentDisplayName="Case" id="{dfde386b-1aff-f111-a2cf-0022486e0cd1}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="casetypecode" displayName="Case Type" parentSchemaName="incident" parentDisplayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Information" parentDisplayName="Case" id="{f658c846-f74c-459b-b591-b97558958106}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="contractdetailid" displayName="Contract Line" parentSchemaName="incident" parentDisplayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Support Request" parentDisplayName="Case" id="{dfde386b-1aff-f111-a2cf-0022486e0cd1}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="contractdetailid" displayName="Contract Line" parentSchemaName="incident" parentDisplayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Information" parentDisplayName="Case" id="{f658c846-f74c-459b-b591-b97558958106}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="contractid" displayName="Contract" parentSchemaName="incident" parentDisplayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Support Request" parentDisplayName="Case" id="{dfde386b-1aff-f111-a2cf-0022486e0cd1}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="contractid" displayName="Contract" parentSchemaName="incident" parentDisplayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Information" parentDisplayName="Case" id="{f658c846-f74c-459b-b591-b97558958106}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="contractservicelevelcode" displayName="Service Level" parentSchemaName="incident" parentDisplayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Support Request" parentDisplayName="Case" id="{dfde386b-1aff-f111-a2cf-0022486e0cd1}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="contractservicelevelcode" displayName="Service Level" parentSchemaName="incident" parentDisplayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Information" parentDisplayName="Case" id="{f658c846-f74c-459b-b591-b97558958106}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="createdon" displayName="Created On" parentSchemaName="incident" parentDisplayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Support Request" parentDisplayName="Case" id="{dfde386b-1aff-f111-a2cf-0022486e0cd1}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="customerid" displayName="Customer" parentSchemaName="incident" parentDisplayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Support Request" parentDisplayName="Case" id="{dfde386b-1aff-f111-a2cf-0022486e0cd1}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="customerid" displayName="Customer" parentSchemaName="incident" parentDisplayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Information" parentDisplayName="Case" id="{f658c846-f74c-459b-b591-b97558958106}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="customersatisfactioncode" displayName="Satisfaction" parentSchemaName="incident" parentDisplayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Information" parentDisplayName="Case" id="{f658c846-f74c-459b-b591-b97558958106}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="description" displayName="Description" parentSchemaName="incident" parentDisplayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Support Request" parentDisplayName="Case" id="{dfde386b-1aff-f111-a2cf-0022486e0cd1}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="entitlementid" displayName="Entitlement" parentSchemaName="incident" parentDisplayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Support Request" parentDisplayName="Case" id="{dfde386b-1aff-f111-a2cf-0022486e0cd1}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="escalatedon" displayName="Escalated On" parentSchemaName="incident" parentDisplayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Support Request" parentDisplayName="Case" id="{dfde386b-1aff-f111-a2cf-0022486e0cd1}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="firstresponsebykpiid" displayName="First Response By KPI" parentSchemaName="incident" parentDisplayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Support Request" parentDisplayName="Case" id="{dfde386b-1aff-f111-a2cf-0022486e0cd1}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="firstresponsesent" displayName="First Response Sent" parentSchemaName="incident" parentDisplayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Support Request" parentDisplayName="Case" id="{dfde386b-1aff-f111-a2cf-0022486e0cd1}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="followupby" displayName="Follow Up By" parentSchemaName="incident" parentDisplayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Support Request" parentDisplayName="Case" id="{dfde386b-1aff-f111-a2cf-0022486e0cd1}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="followupby" displayName="Follow Up By" parentSchemaName="incident" parentDisplayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Information" parentDisplayName="Case" id="{f658c846-f74c-459b-b591-b97558958106}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="incidentid" displayName="Case" parentSchemaName="incident" parentDisplayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Support Request" parentDisplayName="Case" id="{dfde386b-1aff-f111-a2cf-0022486e0cd1}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="influencescore" displayName="Influence Score" parentSchemaName="incident" parentDisplayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Support Request" parentDisplayName="Case" id="{dfde386b-1aff-f111-a2cf-0022486e0cd1}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="isescalated" displayName="Is Escalated" parentSchemaName="incident" parentDisplayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Support Request" parentDisplayName="Case" id="{dfde386b-1aff-f111-a2cf-0022486e0cd1}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="kbarticleid" displayName="Knowledge Base Article" parentSchemaName="incident" parentDisplayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Support Request" parentDisplayName="Case" id="{dfde386b-1aff-f111-a2cf-0022486e0cd1}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="kbarticleid" displayName="Knowledge Base Article" parentSchemaName="incident" parentDisplayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Information" parentDisplayName="Case" id="{f658c846-f74c-459b-b591-b97558958106}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="messagetypecode" displayName="Received As" parentSchemaName="incident" parentDisplayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Support Request" parentDisplayName="Case" id="{dfde386b-1aff-f111-a2cf-0022486e0cd1}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="ownerid" displayName="Owner" parentSchemaName="incident" parentDisplayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Support Request" parentDisplayName="Case" id="{dfde386b-1aff-f111-a2cf-0022486e0cd1}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="ownerid" displayName="Owner" parentSchemaName="incident" parentDisplayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Information" parentDisplayName="Case" id="{f658c846-f74c-459b-b591-b97558958106}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="parentcaseid" displayName="Parent Case" parentSchemaName="incident" parentDisplayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Support Request" parentDisplayName="Case" id="{dfde386b-1aff-f111-a2cf-0022486e0cd1}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="primarycontactid" displayName="Contact" parentSchemaName="incident" parentDisplayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Support Request" parentDisplayName="Case" id="{dfde386b-1aff-f111-a2cf-0022486e0cd1}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="prioritycode" displayName="Priority" parentSchemaName="incident" parentDisplayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Support Request" parentDisplayName="Case" id="{dfde386b-1aff-f111-a2cf-0022486e0cd1}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="prioritycode" displayName="Priority" parentSchemaName="incident" parentDisplayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Information" parentDisplayName="Case" id="{f658c846-f74c-459b-b591-b97558958106}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="productid" displayName="Product" parentSchemaName="incident" parentDisplayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Support Request" parentDisplayName="Case" id="{dfde386b-1aff-f111-a2cf-0022486e0cd1}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="productid" displayName="Product" parentSchemaName="incident" parentDisplayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Information" parentDisplayName="Case" id="{f658c846-f74c-459b-b591-b97558958106}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="productserialnumber" displayName="Serial Number" parentSchemaName="incident" parentDisplayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Support Request" parentDisplayName="Case" id="{dfde386b-1aff-f111-a2cf-0022486e0cd1}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="productserialnumber" displayName="Serial Number" parentSchemaName="incident" parentDisplayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Information" parentDisplayName="Case" id="{f658c846-f74c-459b-b591-b97558958106}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="resolveby" displayName="Resolve By" parentSchemaName="incident" parentDisplayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Support Request" parentDisplayName="Case" id="{dfde386b-1aff-f111-a2cf-0022486e0cd1}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="resolvebykpiid" displayName="Resolve By KPI" parentSchemaName="incident" parentDisplayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Support Request" parentDisplayName="Case" id="{dfde386b-1aff-f111-a2cf-0022486e0cd1}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="responseby" displayName="First Response By" parentSchemaName="incident" parentDisplayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Support Request" parentDisplayName="Case" id="{dfde386b-1aff-f111-a2cf-0022486e0cd1}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="routecase" displayName="Route Case" parentSchemaName="incident" parentDisplayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Support Request" parentDisplayName="Case" id="{dfde386b-1aff-f111-a2cf-0022486e0cd1}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="sentimentvalue" displayName="Sentiment Value" parentSchemaName="incident" parentDisplayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Support Request" parentDisplayName="Case" id="{dfde386b-1aff-f111-a2cf-0022486e0cd1}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="socialprofileid" displayName="Social Profile" parentSchemaName="incident" parentDisplayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Support Request" parentDisplayName="Case" id="{dfde386b-1aff-f111-a2cf-0022486e0cd1}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="statuscode" displayName="Status Reason" parentSchemaName="incident" parentDisplayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Support Request" parentDisplayName="Case" id="{dfde386b-1aff-f111-a2cf-0022486e0cd1}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="statuscode" displayName="Status Reason" parentSchemaName="incident" parentDisplayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Information" parentDisplayName="Case" id="{f658c846-f74c-459b-b591-b97558958106}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="subjectid" displayName="Subject" parentSchemaName="incident" parentDisplayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Support Request" parentDisplayName="Case" id="{dfde386b-1aff-f111-a2cf-0022486e0cd1}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="subjectid" displayName="Subject" parentSchemaName="incident" parentDisplayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Information" parentDisplayName="Case" id="{f658c846-f74c-459b-b591-b97558958106}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="ticketnumber" displayName="Case Number" parentSchemaName="incident" parentDisplayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Support Request" parentDisplayName="Case" id="{dfde386b-1aff-f111-a2cf-0022486e0cd1}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="title" displayName="Case Title" parentSchemaName="incident" parentDisplayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="10" schemaName="csi_checklistitem_Case_incident" displayName="csi_checklistitem_Case_incident" parentSchemaName="incident" parentDisplayName="Case" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="title" displayName="Case Title" parentSchemaName="incident" parentDisplayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Support Request" parentDisplayName="Case" id="{dfde386b-1aff-f111-a2cf-0022486e0cd1}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="title" displayName="Case Title" parentSchemaName="incident" parentDisplayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Information" parentDisplayName="Case" id="{f658c846-f74c-459b-b591-b97558958106}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="traversedpath" displayName="(Deprecated) Traversed Path" parentSchemaName="incident" parentDisplayName="Case" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Support Request" parentDisplayName="Case" id="{dfde386b-1aff-f111-a2cf-0022486e0cd1}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="26" schemaName="Associated Knowledge Records View" displayName="Associated Knowledge Records View" parentSchemaName="knowledgearticleincident" parentDisplayName="Knowledge Article Incident" solution="msdynce_Service (9.0.5.56)" id="{4ce7d553-9bba-4d8f-b209-899af9d3937c}">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Support Request" parentDisplayName="Case" id="{dfde386b-1aff-f111-a2cf-0022486e0cd1}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="26" schemaName="Active Products Lookup View" displayName="Active Products Lookup View" parentSchemaName="product" parentDisplayName="Product" solution="msdynce_ProductManagement (9.0.4.0066)" id="{58afc3c5-8add-4552-98cb-473bc8f75619}">
+          <package appName="msdynce_ProductManagement" version="9.0.26112.10001">msdynce_ProductManagementAnchor (9.0.26112.10001)</package>
+        </Required>
+        <Dependent type="60" displayName="Support Request" parentDisplayName="Case" id="{dfde386b-1aff-f111-a2cf-0022486e0cd1}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="26" schemaName="Active Products Lookup View" displayName="Active Products Lookup View" parentSchemaName="product" parentDisplayName="Product" solution="msdynce_ProductManagement (9.0.4.0066)" id="{58afc3c5-8add-4552-98cb-473bc8f75619}">
+          <package appName="msdynce_ProductManagement" version="9.0.26112.10001">msdynce_ProductManagementAnchor (9.0.26112.10001)</package>
+        </Required>
+        <Dependent type="60" displayName="Information" parentDisplayName="Case" id="{f658c846-f74c-459b-b591-b97558958106}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="26" schemaName="Active Contracts" displayName="Active Contracts" parentSchemaName="contract" parentDisplayName="Contract" solution="msdynce_Service (9.0.5.56)" id="{646de3ee-ebfb-4d19-8a44-4a619505e188}">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Support Request" parentDisplayName="Case" id="{dfde386b-1aff-f111-a2cf-0022486e0cd1}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="26" schemaName="Active Contracts" displayName="Active Contracts" parentSchemaName="contract" parentDisplayName="Contract" solution="msdynce_Service (9.0.5.56)" id="{646de3ee-ebfb-4d19-8a44-4a619505e188}">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Information" parentDisplayName="Case" id="{f658c846-f74c-459b-b591-b97558958106}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="26" schemaName="Associated Cases" displayName="Associated Cases" parentSchemaName="incident" parentDisplayName="Case" solution="msdynce_Service (9.0.5.56)" id="{72210bbb-d9d5-42df-8efd-39395a3cd7a7}">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Support Request" parentDisplayName="Case" id="{dfde386b-1aff-f111-a2cf-0022486e0cd1}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="26" schemaName="Contract Line With Allotments" displayName="Contract Line With Allotments" parentSchemaName="contractdetail" parentDisplayName="Contract Line" solution="msdynce_Service (9.0.5.56)" id="{8fa2705c-7e4c-4c0e-b611-4593b35a4c9e}">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Support Request" parentDisplayName="Case" id="{dfde386b-1aff-f111-a2cf-0022486e0cd1}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="26" schemaName="Contract Line With Allotments" displayName="Contract Line With Allotments" parentSchemaName="contractdetail" parentDisplayName="Contract Line" solution="msdynce_Service (9.0.5.56)" id="{8fa2705c-7e4c-4c0e-b611-4593b35a4c9e}">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Information" parentDisplayName="Case" id="{f658c846-f74c-459b-b591-b97558958106}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="26" schemaName="Valid Entitlements for Cases" displayName="Valid Entitlements for Cases" parentSchemaName="entitlement" parentDisplayName="Entitlement" solution="msdynce_Service (9.0.5.56)" id="{e7ea283b-0490-4956-939b-3325e0798fb8}">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Support Request" parentDisplayName="Case" id="{dfde386b-1aff-f111-a2cf-0022486e0cd1}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="60" displayName="Issue snapshot" parentDisplayName="Case" solution="OmnichannelPrime (1.10.0.346)" id="{185177f7-780e-4897-a60a-32a245841ee9}">
+          <package appName="OmnichannelPrime" version="1.5.1.1543">OmnichannelPrimeAnchor (1.5.1.1543)</package>
+        </Required>
+        <Dependent type="80" schemaName="csi_CommunitySupportIntake" displayName="Community Support Intake" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="60" displayName="Resolve By SLA" parentDisplayName="SLA KPI Instance" solution="msdynce_ServiceLevelAgreement (9.0.26114.1002)" id="{19b14c51-3d43-4d56-ab34-49c540bf468c}">
+          <package appName="msdynce_ServiceLevelAgreement" version="9.0.26114.1002">msdynce_ServiceLevelAgreementAnchor (9.0.26114.1002)</package>
+        </Required>
+        <Dependent type="60" displayName="Support Request" parentDisplayName="Case" id="{dfde386b-1aff-f111-a2cf-0022486e0cd1}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="60" displayName="contact card" parentDisplayName="Contact" solution="msdynce_AppCommon (9.0.4.0066)" id="{707fc57b-c5e6-471b-a180-e37ed28a38e2}">
+          <package appName="msdynce_AppCommon" version="9.0.26112.10001">msdynce_AppCommonAnchor (9.0.26112.10001)</package>
+        </Required>
+        <Dependent type="60" displayName="Support Request" parentDisplayName="Case" id="{dfde386b-1aff-f111-a2cf-0022486e0cd1}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="60" displayName="Case Quick Create" parentDisplayName="Case" solution="msdynce_Service (9.0.5.56)" id="{8e10b902-0b3e-441c-8b12-88e6c1793848}">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="80" schemaName="csi_CommunitySupportIntake" displayName="Community Support Intake" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="60" displayName="Case Reference Panel" parentDisplayName="Case" solution="msdynce_Service (9.0.5.56)" id="{8ed8553f-b520-4fe3-b2e7-59eef8301486}">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="80" schemaName="csi_CommunitySupportIntake" displayName="Community Support Intake" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="60" displayName="App for Outlook Case Quick Create" parentDisplayName="Case" solution="AppforOutlookPatch (1.2.409)" id="{ac33e173-6502-4816-ab48-c3eefd7be580}">
+          <package appName="Guided Help Package" version="1.2.409">AppforOutlookCDSSolution (1.2.409)</package>
+        </Required>
+        <Dependent type="80" schemaName="csi_CommunitySupportIntake" displayName="Community Support Intake" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="60" displayName="account card" parentDisplayName="Account" solution="msdynce_AppCommon (9.0.4.0066)" id="{b028db32-3619-48a5-ac51-cf3f947b0ef3}">
+          <package appName="msdynce_AppCommon" version="9.0.26112.10001">msdynce_AppCommonAnchor (9.0.26112.10001)</package>
+        </Required>
+        <Dependent type="60" displayName="Support Request" parentDisplayName="Case" id="{dfde386b-1aff-f111-a2cf-0022486e0cd1}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="60" displayName="Case Card" parentDisplayName="Case" solution="msdynce_Service (9.0.5.56)" id="{e8f97346-4f58-47de-964f-cbd64a52011b}">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="80" schemaName="csi_CommunitySupportIntake" displayName="Community Support Intake" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="60" displayName="First Response SLA" parentDisplayName="SLA KPI Instance" solution="msdynce_ServiceLevelAgreement (9.0.26114.1002)" id="{ede9dac3-e143-4be4-acc8-237309e31210}">
+          <package appName="msdynce_ServiceLevelAgreement" version="9.0.26114.1002">msdynce_ServiceLevelAgreementAnchor (9.0.26114.1002)</package>
+        </Required>
+        <Dependent type="60" displayName="Support Request" parentDisplayName="Case" id="{dfde386b-1aff-f111-a2cf-0022486e0cd1}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="60" displayName="Case Quick Create for Multisession" parentDisplayName="Case" solution="msdynce_ServicePatch201911 (9.0.26114.1014)" id="{f43b46e9-17a4-4443-afc4-141d40a46f22}">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="80" schemaName="csi_CommunitySupportIntake" displayName="Community Support Intake" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="60" displayName="Information" parentDisplayName="Case" solution="msdynce_Service (9.0.5.56)" id="{f658c846-f74c-459b-b591-b97558958106}">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Information" parentDisplayName="Case" id="{f658c846-f74c-459b-b591-b97558958106}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="61" schemaName="msdyn_/ActivityFeeds.Form.js" displayName="msdyn_/ActivityFeeds.Form.js" solution="ActivityFeedsCore (9.0.0.0016)">
+          <package appName="ActivityFeedsCore" version="9.0.0.0016">ActivityFeedsCore (9.0.0.0016)</package>
+        </Required>
+        <Dependent type="60" displayName="Information" parentDisplayName="Case" id="{f658c846-f74c-459b-b591-b97558958106}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="61" schemaName="msdyn_/Images/AppModule_Default_Icon.png" displayName="msdyn_/Images/AppModule_Default_Icon.png" solution="AppModuleWebResources (2.5)">
+          <package appName="AppModule Web Resources Package" version="2.5">AppModuleWebResources (2.5)</package>
+        </Required>
+        <Dependent type="80" schemaName="csi_CommunitySupportIntake" displayName="Community Support Intake" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="61" schemaName="msdyn_/RecordWall.htm" displayName="msdyn_/RecordWall.htm" solution="ActivityFeedsCore (9.0.0.0016)">
+          <package appName="ActivityFeedsCore" version="9.0.0.0016">ActivityFeedsCore (9.0.0.0016)</package>
+        </Required>
+        <Dependent type="60" displayName="Information" parentDisplayName="Case" id="{f658c846-f74c-459b-b591-b97558958106}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="61" schemaName="msdyn_CopilotCaseSummaryLibrary.js" displayName="msdyn_CopilotCaseSummaryLibrary.js" solution="msdyn_CSIntelligence (9.2.26114.1031)">
+          <package appName="Service Intelligence Package" version="9.2.26114.1031">msdyn_ServiceIntelligenceAnchor (9.2.26114.1031)</package>
+        </Required>
+        <Dependent type="60" displayName="Support Request" parentDisplayName="Case" id="{dfde386b-1aff-f111-a2cf-0022486e0cd1}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="61" schemaName="Service/Incident/Incident_main_system_library.js" displayName="Service/Incident/Incident_main_system_library.js" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Information" parentDisplayName="Case" id="{f658c846-f74c-459b-b591-b97558958106}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="61" schemaName="Service/Incident/Ribbon/Incident_ribbon_library.js" displayName="Service/Incident/Ribbon/Incident_ribbon_library.js" solution="msdynce_Service (9.0.5.56)">
+          <package appName="msdynce_Service" version="9.0.26114.1014">msdynce_ServiceAnchor (9.0.26114.1014)</package>
+        </Required>
+        <Dependent type="60" displayName="Support Request" parentDisplayName="Case" id="{dfde386b-1aff-f111-a2cf-0022486e0cd1}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="66" schemaName="MscrmControls.CardFeedContainer.CardFeedContainer" displayName="MscrmControls.CardFeedContainer.CardFeedContainer" solution="BaseCustomControlsCore (9.0.2612.1006)" />
+        <Dependent type="60" displayName="Support Request" parentDisplayName="Case" id="{dfde386b-1aff-f111-a2cf-0022486e0cd1}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="66" schemaName="MscrmControls.CSIntelligence.CopilotCaseSummaryControl" displayName="MscrmControls.CSIntelligence.CopilotCaseSummaryControl" solution="msdyn_CSIntelligence (9.2.26114.1031)">
+          <package appName="Service Intelligence Package" version="9.2.26114.1031">msdyn_ServiceIntelligenceAnchor (9.2.26114.1031)</package>
+        </Required>
+        <Dependent type="60" displayName="Support Request" parentDisplayName="Case" id="{dfde386b-1aff-f111-a2cf-0022486e0cd1}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="SettingDefinition" displayName="AppChannel" solution="msdyn_AppFrameworkInfraExtensions (1.0.0.28)" id.uniquename="AppChannel">
+          <package appName="PowerAppsAppFramework Package" version="1.0.0.30">PowerAppsAppFramework_Anchor (1.0.0.30)</package>
+        </Required>
+        <Dependent type="AppSetting" displayName="parentappmoduleid.uniquename=csi_CommunitySupportIntake,settingdefinitionid.uniquename=AppChannel" id.parentappmoduleid.uniquename="csi_CommunitySupportIntake" id.settingdefinitionid.uniquename="AppChannel" />
+      </MissingDependency>
+    </MissingDependencies>
+  </SolutionManifest>
+</ImportExportXml>

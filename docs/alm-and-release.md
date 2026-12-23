@@ -7,7 +7,7 @@ In place now: solution-based development, source control and continuous integrat
 | Practice | How it is done here |
 |---|---|
 | Solution-based development | Every component sits in one unmanaged solution under the `csi` publisher. Nothing is customized in the default solution. |
-| Source control | Unmanaged solution unpacked into `solution/unmanaged/`, with the script, tests and documentation in the same Git repository. |
+| Source control | Unmanaged solution export unzipped into `solution/unmanaged/`, with the script, tests and documentation in the same Git repository. Splitting it further with `pac solution unpack` is a next step. |
 | Versioning | Solution version `major.minor.build.revision`. Each export raises the revision. Git tags match the solution version. |
 | Continuous integration | `ci.yml` runs a syntax check and 18 unit tests on every push and pull request. |
 | Static analysis | Solution checker run on the solution before export. Findings recorded below. |
