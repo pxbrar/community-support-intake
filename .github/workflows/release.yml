@@ -1,0 +1,42 @@
+name: Release
+
+# Run from the Actions tab: Release > Run workflow > enter the solution version.
+# Publishes the managed solution zip as a GitHub Release after the tests pass.
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Solution version, for example 1.0.0.1"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Unit tests must pass before a release
+        run: |
+          npm run lint
+          npm test
+      - name: Check the managed solution is present
+        run: |
+          if ! ls solution/managed/*.zip >/dev/null 2>&1; then
+            echo "No managed solution zip found in solution/managed/. Export it first."
+            exit 1
+          fi
+      - name: Publish the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ inputs.version }}
+        run: |
+          gh release create "v${VERSION}" solution/managed/*.zip \
+            --target "${GITHUB_SHA}" \
+            --title "Community Support Intake ${VERSION}" \
+            --notes "Managed solution ${VERSION}. Unit tests passed in this run."

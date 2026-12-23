@@ -1,0 +1,8 @@
+{
+  "sourceReference": "LEGACY-000123",
+  "applicantEmail": "test.applicant.two@example.com",
+  "programName": "Family Wellness Fund",
+  "householdSize": 3,
+  "monthlyIncome": 2950.00,
+  "consentGiven": true
+}

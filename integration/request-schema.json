@@ -1,0 +1,12 @@
+{
+  "type": "object",
+  "properties": {
+    "sourceReference": { "type": "string" },
+    "applicantEmail": { "type": "string" },
+    "programName": { "type": "string" },
+    "householdSize": { "type": "integer" },
+    "monthlyIncome": { "type": "number" },
+    "consentGiven": { "type": "boolean" }
+  },
+  "required": ["sourceReference", "applicantEmail", "programName", "householdSize", "monthlyIncome"]
+}

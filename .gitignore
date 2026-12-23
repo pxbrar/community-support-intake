@@ -1,0 +1,6 @@
+node_modules/
+.DS_Store
+*.log
+# Never commit exported data or anything from a real environment
+exports/
+*.env

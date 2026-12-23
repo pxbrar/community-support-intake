@@ -1,0 +1,11 @@
+{
+  "name": "community-support-intake",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sample case-intake app on Dynamics 365 Customer Service and Dataverse. Form logic and its unit tests.",
+  "scripts": {
+    "test": "node --test",
+    "lint": "node --check webresources/csi_supportrequest.js"
+  },
+  "engines": { "node": ">=20" }
+}
